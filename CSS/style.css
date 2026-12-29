@@ -84,3 +84,5 @@
     
 }
 .instructions{text-align:center;font-family:Arial,sans-serif;font-size:18px;padding:16px;color:#1e1b4b;background:#e0f6ff}@media(max-width:768px){.game-board{height:70vh}.mario{width:110px}.pipe{width:64px}.clouds{width:240px}.instructions{font-size:16px}}
+
+.jump-button{display:block;margin:12px auto;padding:14px 42px;border:0;border-radius:999px;background:#c51111;color:#fff;font-size:20px;font-weight:bold;cursor:pointer;touch-action:manipulation}body{touch-action:manipulation}

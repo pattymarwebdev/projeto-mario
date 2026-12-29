@@ -21,7 +21,7 @@ const marioPosition = +window.getComputedStyle(mario).bottom.replace('px', '');
 
 
 
-            if (pipePosition <= 90 && pipePosition > 20 && marioPosition < 80) {
+            if (pipePosition <= 70 && pipePosition > 35 && marioPosition < 55) {
                 pipe.style.animation = 'none';
                 pipe.style.left = `${pipePosition}px`;
 

@@ -44,3 +44,5 @@ document.addEventListener('keydown', (event) => { if (event.code === 'Space' || 
 document.addEventListener('click', jump);
 document.addEventListener('touchstart', (event) => { event.preventDefault(); jump(); }, { passive: false });
 
+
+const jumpButton=document.querySelector('.jump-button'); if(jumpButton){jumpButton.addEventListener('click',jump); jumpButton.addEventListener('touchstart',(e)=>{e.preventDefault();jump();},{passive:false});}

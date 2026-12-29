@@ -83,3 +83,4 @@
         }
     
 }
+.instructions{text-align:center;font-family:Arial,sans-serif;font-size:18px;padding:16px;color:#1e1b4b;background:#e0f6ff}@media(max-width:768px){.game-board{height:70vh}.mario{width:110px}.pipe{width:64px}.clouds{width:240px}.instructions{font-size:16px}}

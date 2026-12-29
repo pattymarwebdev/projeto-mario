@@ -40,5 +40,7 @@ const marioPosition = +window.getComputedStyle(mario).bottom.replace('px', '');
         }, 10); 
 
 
-document.addEventListener('keydown', jump);
+document.addEventListener('keydown', (event) => { if (event.code === 'Space' || event.key === ' ') { event.preventDefault(); jump(); } });
+document.addEventListener('click', jump);
+document.addEventListener('touchstart', (event) => { event.preventDefault(); jump(); }, { passive: false });
 
